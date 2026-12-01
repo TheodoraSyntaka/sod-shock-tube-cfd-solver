@@ -46,7 +46,11 @@ The simulation captures the three characteristic wave structures of the Sod prob
 3. Shock wave
 
 Numerical diffusion is observed near discontinuities, as expected from the first-order Rusanov scheme.
+### Density Evolution
 
+The following figure illustrates the density distribution at different simulation times.
+
+![Density Evolution - Sod Shock Tube](density_evolution.png)
 ## Requirements
 
 - Python 3
