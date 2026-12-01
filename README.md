@@ -51,6 +51,12 @@ Numerical diffusion is observed near discontinuities, as expected from the first
 The following figure illustrates the density distribution at different simulation times.
 
 ![Density Evolution - Sod Shock Tube](density_evolution.png)
+
+### Grid Convergence Study
+
+The following figure shows the L1 error reduction as the computational mesh is refined.
+
+![Grid Convergence Study](final_grid_convergence.png)
 ## Requirements
 
 - Python 3
