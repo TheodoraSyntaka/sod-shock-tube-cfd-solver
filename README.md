@@ -1,0 +1,73 @@
+# Sod Shock Tube CFD Solver — Python
+
+## Overview
+
+This project implements a one-dimensional Computational Fluid Dynamics (CFD) solver for the classical Sod Shock Tube problem.
+
+The solver uses the compressible Euler equations and the Finite Volume Method to simulate the propagation of shock waves, contact discontinuities and rarefaction waves.
+
+## Numerical Methods
+
+- One-dimensional compressible Euler equations
+- Finite Volume Method
+- First-order Rusanov numerical flux
+- CFL-based adaptive time stepping
+- Transmissive boundary conditions
+
+## Simulation Parameters
+
+| Parameter | Value |
+|---|---:|
+| Ratio of specific heats (\(\gamma\)) | 1.4 |
+| Computational domain | [0, 1] |
+| Initial diaphragm position | 0.5 |
+| Main grid resolution | 400 cells |
+| CFL number | 0.5 |
+| Final simulation time | 0.20 |
+
+## Verification and Validation
+
+The solver is evaluated using:
+
+- Comparison against the exact Riemann solution.
+- Mass and total energy conservation checks.
+- Physical validity checks for density and pressure.
+- Grid convergence study with 100, 200, 400 and 800 cells.
+- L1, L2 and L-infinity error metrics.
+
+The numerical results show decreasing L1 errors with mesh refinement.
+
+## Main Results
+
+The simulation captures the three characteristic wave structures of the Sod problem:
+
+1. Rarefaction wave
+2. Contact discontinuity
+3. Shock wave
+
+Numerical diffusion is observed near discontinuities, as expected from the first-order Rusanov scheme.
+
+## Requirements
+
+- Python 3
+- NumPy
+- Matplotlib
+
+## How to Run
+
+The project is provided as a Jupyter Notebook and can be executed using Google Colab.
+
+1. Open Google Colab.
+2. Upload `Sod_Shock_Tube_CFD_Solver_Python.ipynb`.
+3. Select Runtime → Run all.
+
+## Future Work
+
+- Higher-order spatial reconstruction.
+- HLL and HLLC flux comparisons.
+- Two-dimensional compressible flow simulations.
+- Numerical performance optimization.
+
+## Author
+
+Developed as a Computational Fluid Dynamics learning and engineering project.
