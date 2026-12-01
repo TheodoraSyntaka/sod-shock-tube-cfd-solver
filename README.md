@@ -57,6 +57,15 @@ The following figure illustrates the density distribution at different simulatio
 The following figure shows the L1 error reduction as the computational mesh is refined.
 
 ![Grid Convergence Study](final_grid_convergence.png)
+
+### Grid Convergence Results
+
+| Number of Cells | Density L1 Error | Velocity L1 Error | Pressure L1 Error |
+|---:|---:|---:|---:|
+| 100 | 0.02351 | 0.04151 | 0.02168 |
+| 200 | 0.01648 | 0.02439 | 0.01332 |
+| 400 | 0.01079 | 0.01406 | 0.00802 |
+| 800 | 0.00692 | 0.00801 | 0.00472 |
 ## Requirements
 
 - Python 3
